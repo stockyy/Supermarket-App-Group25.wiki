@@ -1,4 +1,4 @@
-## ## Meeting - 9th of March
+## ## 9th of March
 
 I've uploaded meeting notes from our meeting. 
 

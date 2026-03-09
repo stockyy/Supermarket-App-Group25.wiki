@@ -2,4 +2,4 @@ Meeting notes will be under this page.
 
 # Meeting Notes
 
-- [[Meeting-6-March]]
+- [[6th of March]]

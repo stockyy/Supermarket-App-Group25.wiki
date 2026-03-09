@@ -2,4 +2,4 @@
 
 I've uploaded meeting notes from our meeting. 
 
-<img width="330" height="253" alt="image" src="https://github.com/user-attachments/assets/578c3a08-4641-4ef3-8323-e015fd166fca" />
+<img width="546" height="418" alt="image" src="https://github.com/user-attachments/assets/dbffd21e-b8e4-4fdd-aa6e-6f788ee068aa" />

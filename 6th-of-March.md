@@ -1,4 +1,4 @@
-## # Meeting - 6th of March
+## # 6th of March
 
 I've attached an image of the notes I took for our meeting. Also, I attached the image of the general project modularisation we've agreed too. Would like to point out again, as Elchin mentioned in the meeting, this doesn't mean we have to stick to one module of the project and only develop that. These categories are more so to provide a way to understand the different moving parts of the project, so it doesn't just become   a big much mush of functions in our minds. 
 

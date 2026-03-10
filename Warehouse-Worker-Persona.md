@@ -22,11 +22,11 @@
 * Live Database Updates: To ensure the app always knows how much stock there is, when a picker scans an item into a crate, the stock numbers are updated to reflect that. This also helps to ensure that the Warehouse Manager's audits are accurate and prevents the E-Commerce system from selling phantom stock to the Customer.
 
 ## References
-This persona is largely based on my professional experience as a supermarket warehouse picker and informal interviews with multiple supermarket colleagues, gounded in their own observed behaviours, behaviours that they have noticed in others, their goals, and their pain points.
-* Additional Articles that helped to build this persona:
-  * [Forms2Mobile - Emphasises the importance of a barcode scanning system to avoid mispicks & live database updates](https://forms2mobile.com/blog/stop-mispicks-warehouse-qr-code-management-low-no-code/)
-  * [SSE Technologies – Shows that barcode scanning scanning improves picking speed, accuracy and supports real-time stock updates.](https://ssetechnologies.com/barcode-warehouse-scanning/)
-  * [Supply Chain Brain – Highlights that “phantom inventory” is a known warehouse/retail problem where systems show stock that is not physically on shelves.](https://www.supplychainbrain.com/blogs/1-think-tank/post/39481-navigating-phantom-inventory-with-ai-powered-detection)
+This persona based on the following articles, along with my professional experience as a supermarket warehouse picker and informal interviews with multiple supermarket colleagues. These articles illustrated the need for systems like barcode scanning, wastage & offsales to keep pick rate & accuracy high, and increase the accuracy of system stock estimates:
+ * [Forms2Mobile - Emphasises the importance of a barcode scanning system to avoid mispicks & live database updates](https://forms2mobile.com/blog/stop-mispicks-warehouse-qr-code-management-low-no-code/)
+ * [SSE Technologies – Shows that barcode scanning scanning improves picking speed, accuracy and supports real-time stock updates.](https://ssetechnologies.com/barcode-warehouse-scanning/)
+ * [Supply Chain Brain – Highlights that “phantom inventory” is a known warehouse/retail problem where systems show stock that is not physically on shelves.](https://www.supplychainbrain.com/blogs/1-think-tank/post/39481-navigating-phantom-inventory-with-ai-powered-detection)
 
 ## Version History
 * v1 (10/3/26) - Completed Initial Persona
+* v2 (10/3/26) - Updated References

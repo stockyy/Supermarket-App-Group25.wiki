@@ -1,0 +1,13 @@
+# Meetings & Retrospectives
+
+This page serves as the central directory for our team's weekly synchronization meetings and Agile sprint retrospectives. 
+
+Keeping detailed records ensures everyone is aligned on responsibilities, decisions, and action items.
+
+## 📝 Meeting Notes
+* [6th of March](https://github.com/stockyy/Supermarket-App-Group25/wiki/6th-of-March#-6th-of-march)
+* [9th of March](https://github.com/stockyy/Supermarket-App-Group25/wiki/9th-of-March#-9th-of-march)
+
+## 🔄 Sprint Retrospectives
+*We conduct retrospectives at the end of each sprint to review our workflow, discuss what went well, and identify areas for improvement.*
+* *(Placeholder for Sprint 1 Retrospective)*

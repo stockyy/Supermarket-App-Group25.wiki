@@ -12,7 +12,11 @@
   <summary><b>User Reasearch (Personas & Job Stories)</b></summary>
   <ul>
     <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Job-Stories">Job Stories</a></li>
-    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Worker-Persona">Warehouse Worker</a></li>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Worker-Persona">Warehouse Worker Persona</a></li>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Manager-Persona">Warehouse Manager Persona</a></li>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Customer-Persona">Customer Persona</a></li>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Marketing-Persona">Marketing Persona</a></li>
+
   </ul>
 </details>
 

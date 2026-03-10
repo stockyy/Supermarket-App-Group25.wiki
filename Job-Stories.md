@@ -4,3 +4,6 @@
 * **When** I cannot find an item on the shelf, **I want to** be guided through checking all locations and viewing an image of an ideal substitute, **so that** I can quickly resolve the issue and keep my pick rate up.
 * **When** a product is completely missing even after looking through backstock, **I want to** push it to the offsale list, **so that** I can force the stock level to 0 and notify the manager.
 * **When** I accidentally drop a jar or find out-of-date produce, **I want to** quickly log the item as wastage with a reason, **so that** I can accurately reduce the live stock levels and move on.
+
+## Version History
+* v1 - Warehouse Worker Job Stories

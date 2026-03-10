@@ -13,7 +13,8 @@ We operate using an Agile methodology, ensuring continuous iteration, regular te
 
 ## 👥 User Research & Requirements
 Our system is fundamentally driven by user needs. Every feature we develop is grounded in real-world observations and mapped directly to these profiles.
-* **Personas:** * [Warehouse Worker Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Worker-Persona)
+* **Personas:** 
+  * [Warehouse Worker Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Worker-Persona)
   * [Warehouse Manager Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Manager-Persona)
   * [Customer Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Customer-Persona)
   * [Marketing Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Marketing-Persona)

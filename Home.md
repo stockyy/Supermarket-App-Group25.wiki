@@ -9,7 +9,7 @@ This wiki serves as the central repository for our team's project management, sy
 ## 📅 Project Management & Agile Tracking
 We operate using an Agile methodology, ensuring continuous iteration, regular team synchronization, and reflection.
 * **Meetings & Retrospectives:** [View all Meeting Notes and Sprint Retrospectives](https://github.com/stockyy/Supermarket-App-Group25/wiki/Meetings-and-Retrospectives)
-* **Task Tracking:** View our live [GitHub Project Board]() for current issues and milestones.
+* **Task Tracking:** View our live [GitHub Project Board](https://github.com/users/stockyy/projects/3/views/1) for current issues and milestones.
 
 ## 👥 User Research & Requirements
 Our system is fundamentally driven by user needs. Every feature we develop is grounded in real-world observations and mapped directly to these profiles.

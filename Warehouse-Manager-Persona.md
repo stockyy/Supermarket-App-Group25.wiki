@@ -5,7 +5,7 @@
 **Role:** Marketing & Sales Manager
 
 
-# Background:
+## Background:
 
 Roofus is a non-technical user, primarily working with data and reports to understand customer behaviour. He manages a small team responsible for matters like digital promotions, seasonal campaigns and product visibility on the website. Though he’s a non technical user he’s comfortable to navigate through the website through his business dashboard and analytics tools. Roofus is scrupulous with his time, he needs an interface in which he can gather relevant information at a glance, only travelling off a page due to necessity. Before each team meeting, Roofus needs to be able to easily filter for key metrics and export himself relevant statistical summaries for presentations. He wishes for priorities, clarity and ease of use without sacrificing much functionality. 
 

@@ -1,7 +1,7 @@
 ## Kotlin Server (Ktor)
 * Contains all of the core business logic for the application.
 * Built using Ktor framework.
-* Acts purely as a REST APU that processes requests and serves JSON data to the frontends.
+* Acts purely as a REST API that processes requests and serves JSON data to the frontends.
 
 ## Database (SQLite)
 * Stores all persistent data, including user accounts, product details, live stock levels, and order history.
@@ -17,8 +17,8 @@
 * For Elchin to edit: Why specifically python for this and not just Kotlin? Need to justify on here.
 
 ## Mobile App (Extension)
-* * Development starts when main site & backend functionality is finalised & stable.
-* * Operates identiacally to the web sitewebsite, querying the Kotlin server for its data.
-* * Programmed in Kotlin, using the Jetpack Compose toolkit.
+* Development starts when main site & backend functionality is finalised & stable.
+* Operates identiacally to the web sitewebsite, querying the Kotlin server for its data.
+* Programmed in Kotlin, using the Jetpack Compose toolkit.
 
 

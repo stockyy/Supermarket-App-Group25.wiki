@@ -9,9 +9,25 @@
 </details>
 
 <details>
-  <summary><b>Personas</b></summary>
+  <summary><b>User Reasearch (Personas & Job Stories)</b></summary>
   <ul>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Job-Stories">Job Stories</a></li>
     <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Worker">Warehouse Worker</a></li>
-    <li><a href="Personas">All Personas</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Design & UX</b></summary>
+  <ul>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Wireframes">Wireframes</a></li>
+    <li? Prototypes/Figma Links</li>
+    <li> User Stories</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Development & Technical</b></summary>
+  <ul>
+    <li><a href="Project-Structure">Project Structure</a></li>
   </ul>
 </details>

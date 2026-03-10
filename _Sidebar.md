@@ -20,8 +20,8 @@
   <summary><b>Design & UX</b></summary>
   <ul>
     <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/Wireframes">Wireframes</a></li>
-    <li? Prototypes/Figma Links</li>
-    <li> User Stories</li>
+    <li>Prototypes/Figma Links</li>
+    <li>User Stories</li>
   </ul>
 </details>
 

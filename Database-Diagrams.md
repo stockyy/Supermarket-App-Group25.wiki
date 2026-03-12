@@ -5,7 +5,7 @@ Below is the Entity-Relationship Diagram (ERD) defining the architecture for the
 For an interactive, high-resolution view, please explore the **[live ERD on dbdiagram.io](https://dbdiagram.io/d/Supermarket-69b14ebe77d079431b5b09b3)**.
 
 ## Visual Diagram
-![Entity-Relationship Diagram showing Customers, Orders, Logistics, and Products tables](https://github.com/user-attachments/assets/8379b392-e5eb-4b8d-8bf8-e77f3b436dc6)
+![Entity-Relationship Diagram showing Customers, Orders, Logistics, and Products tables](https://github.com/user-attachments/assets/5542a88b-5742-4ab4-8f34-1c8d56b3ddb4)
 
 ---
 
@@ -75,3 +75,18 @@ For an interactive, high-resolution view, please explore the **[live ERD on dbdi
 ### Route Table
 * The logistics schedule.
 * Groups delivery crates together, assigns them to a specic driver, and sets the date for the van's journey
+
+## Version Control
+* ***v1 (11/3/26)***: 
+  * Inital database design upload
+* ***v2 (12/3/26)***:
+  * Added wasteBag as a 'Product' attribute instead of it being a 'Wastage Log' Attribute.
+  * Added orderId attribute to substituteItem
+  * Specified logic for 'quantity' on 'Picklist'.
+    * (Instances of items priced by weight count as 1)
+  * Future work needed:
+    * Need to setup default substitutions for each product.
+    * Need to properly research define waste locations & reasons
+
+
+

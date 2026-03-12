@@ -14,7 +14,8 @@
 
 ## Analytics
 * Coded using Python and Django for generating analytics.
-* For Elchin to edit: Why specifically python for this and not just Kotlin? Need to justify on here.
+* For Elchin to edit: Why specifically Python for this and not just Kotlin? Need to justify on here.
+* I believe Python is better for data analytics. For example, when forecasting demand in a supermarket context, the Holt–Winters method can be implemented efficiently using libraries such as statsmodels. Also, data visualisation is much easier via Python libraries such as matplotlib, and logistics handling is much easier with OR Tools API. Therefore, I think for the business side of things, Python is much better.
 
 ## Mobile App (Extension)
 * Development starts when main site & backend functionality is finalised & stable.

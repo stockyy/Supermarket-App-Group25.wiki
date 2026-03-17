@@ -19,4 +19,6 @@
 * Provides High-Quality and Useful Data: Tracks users' actions while they are using the website, and provides that data.
 * Provides Visualisation Tools: The app will be able to visualise key metrics such as most visited items, most purchased items, conversion rate per item, demand forecast, and others.
 
+## Version History:
+* v1 (17/03/2026) - First version of the marketing persona
 

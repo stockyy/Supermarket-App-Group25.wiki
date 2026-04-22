@@ -80,17 +80,49 @@ Each wireframe serves the following purpose :
 ## Warehouse Worker Wireframe
 
 ### Latest Version (v1)
-![worker wireframe v1](https://github.com/user-attachments/assets/af6aa28a-36fa-46a4-be20-0c481ed34efd)
+![worker wireframe v2](https://github.com/user-attachments/assets/2eb4d1a6-dbd2-43b6-a257-e0ffa2a9ee45)
+
 
 ### Changes / Justification
-### v1 – 2026-04-20
+### v1 – 2026-02-24
 - Initial workflow covering picking, substitutions, and stock handling
 - Includes edge cases like "item not found" and crate handling
 
+### v2 - 2026-04-22
+**General UI and Layout Changes**
+* **Orientation Shift:** Switched from a portrait, mobile-phone layout to a landscape, tablet/desktop-style layout.
+* **Persistent Global Header:** Implemented a standardized header across almost all screens featuring:
+  * A global `[Back]` arrow.
+  * `Supermarket Name` centered which acts as a home button.
+  * A `[Settings]` icon on the top right.
+* **Removed Login Screen**: This is seperate to the worker wireframe as the same login page is used by all users.
+
+**New Pages Added**
+* **Settings:** Accessed via the global header icon. Displays user profile data (`User's name`, `User's ID`), a "Total picks completed" metric, and the `Logout` button.
+* **Scan Crates:** Inserted at the beginning of the picking flow. Allows workers to input/scan IDs for up to 6 crates assigned to their current pick.
+* **Pick List Finished:** A final wrap-up step added to the end of the picking flow. Prompts the worker to "Put away Crates" with a summary list of locations, and a `Complete Putaway` button.
+* **Choose Item:** A new routing screen between the Main Menu and Stock/Wastage modules. Allows the user to explicitly "Enter product id" or use a dropdown to "Select product" before proceeding.
+
+**Feature Flow Refinements**
+* Added arrows to properly represent the program flow.
+* **Picking Flow**
+  * **End-to-End Crate Management:** Crate tracking is now shown at the start(**Scan Crates**) and end (**Pick List Finished**) of the workflow.
+  * **Substitution Handling ("Not on shelf"):** Streamlined the decision flow to either `Defer to end of list` or `Pick substitution`, removing the immediate offsale trigger from this specific view.
+* **Wastage & Stock Levels**
+  * **Wastage Form UI:** Replaced the large, chunky reason buttons ("damaged", "out of date") with a standard desktop form featuring a `Waste reason` dropdown menu and a precise text/number input for quantity.
+  * **Comprehensive Stock View:** Upgraded the Stock Levels screen to display:
+    * `Current Stock Level`
+    * `Next delivery: [date] [quantity]`
+    * Direct input field to `Amend Stock level` on the same screen.
 ---
 
 ### Version History
-_No previous versions yet_
+<details>
+<summary>Click to see v1</summary>
+
+![customer wireframe v1](https://github.com/user-attachments/assets/e6a8ae1c-3f1c-443d-aab0-e9d4bc0bf393)
+
+</details>
 
 ---
 

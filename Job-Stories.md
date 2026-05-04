@@ -1,14 +1,24 @@
-# Warehouse Worker
-* **When** I am starting a pick, **I want to** select a specific department (like Ambient or Chilled), **so that** I can pick items efficiently without walking back and forth across the warehouse.
-* **When** I am picking orders whilst using multiple crates (usually 8-12) at the same time, **I want to** scan the product barcode and then the specific crate, **so that** I can ensure the right item goes to the right customer without mix-ups.
-* **When** I cannot find an item on the shelf, **I want to** be guided through checking all locations and viewing an image of an ideal substitute, **so that** I can quickly resolve the issue and keep my pick rate up.
-* **When** a product is completely missing even after looking through backstock, **I want to** push it to the offsale list, **so that** I can force the stock level to 0 and notify the manager.
-* **When** I accidentally drop a jar or find out-of-date produce, **I want to** quickly log the item as wastage with a reason, **so that** I can accurately reduce the live stock levels and move on.
+## Aiden Tandy (Night-Shift Warehouse Picker)
 
-# Customer
-* **When** I am building my weekly shopping basket on the web app, **I want to** see stock levels that are updated in real-time, **so that** I don't have to deal with unexpected substitutions or missing ingredients for my family's meals.
-* **When** my order has been picked by the warehouse team, **I want to** review any price changes and substitution details through the app, **so that** I can maintain control over my household budget.
+- **JB-W-01:** **When** I start my shift and need to select a picklist, **I want to** choose a list restricted to a specific supermarket section (e.g., Frozen or Chilled), **so I can** maintain cold chain compliance and prevent items from spoiling while I pick.
+- **JB-W-02:** **When** I am picking multiple orders simultaneously, **I want to** be explicitly told which of my 6 crates to place a scanned item into, **so I can** prevent mixing up different customers' groceries.
+- **JB-W-03:** **When** I cannot find a product on the shelf, **I want to** be presented with pre-determined substitution options and visual cues, **so I can** quickly select an appropriate replacement without guessing.
+- **JB-W-04:** **When** I accidentally drop an item or find damaged goods, **I want to** quickly log the item as wastage and be told which colored waste bag to use, **so I can** immediately correct the database stock level and dispose of the item correctly.
+- **JB-W-05:** **When** I finish a picklist, **I want to** check my "Settings" profile to see my average pick rate (items per hour) and total completed lists, **so I can** track my performance and try to beat my previous targets.
+- **JB-W-06:** **When** I am picking an order and confirm an item is completely missing from both the shelf and backstock, **I want to** log it as an "offsale" directly from my picking screen, **so I can** record the missing product on the system & immediately move on to my next item without halting my pick rate.
+- **JB-W-07:** **When** I am actively picking items on my route, **I want to** be able to click a button to view the entire list of remaining products, **so I can** look ahead, anticipate my upcoming picks, and mentally group picks that are located close together.
+
+## Sarah Jenkins (Customer)
+
+- **JB-C-01:** **When** I am building my weekly shopping basket on the web app, **I want to** see stock levels that are updated in real-time, **so that** I don't have to deal with unexpected substitutions or missing ingredients for my family's meals.
+- **JB-C-02:** **When** my order has been picked by the warehouse team, **I want to** review any price changes and substitution details through the app, **so that** I can maintain control over my household budget.
+
+## Oliver Smith (Marketing Analyst)
+
+- **JB-M-01:** **When** I am reviewing the platform's performance, **I want to** view high-quality aggregated sales and behavior data, **so I can** make data-driven decisions regarding future promotions.
 
 ## Version History
-* v1 - Warehouse Worker Job Stories
-* v2 - Customer Job Stories
+
+- v1 - Warehouse Worker Job Stories
+- v2 - Customer Job Stories
+- v3 (4/5/26) - Updated warehouse worker Job Stories and mapped IDs

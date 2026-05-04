@@ -8,6 +8,8 @@
     <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/24th-of-March#-24th-of-march">24th of March</a></li>
     <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/25th-of-March-(Client-meeting)">25th of March (Client meeting)</a></li>
     <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/14th-of-April">14th of April</a></li>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/19th-April">19th of April</a></li>
+    <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/28th-April">28th of April</a></li>
     <li><a href="https://github.com/stockyy/Supermarket-App-Group25/wiki/3rd-of-May">3rd of May</a></li>
   </ul>
 </details>

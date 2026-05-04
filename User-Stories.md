@@ -1,4 +1,4 @@
-# User Stories & Agile Requirements
+# User Stories
 
 Our system architecture and feature prioritization are driven by user needs. Below are our core user stories, translating our Persona research and Job Stories into actionable development tasks.
 

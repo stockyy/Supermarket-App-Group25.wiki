@@ -28,7 +28,7 @@
 | Ned Stockford | Present       | Minute Taker.                           |
 | Rafi Kyum     | Present       |                                         |
 | Yixuan Zhuo   | Present       |                                         |
-| Elchin        | Absent        | **Reason:** Not responding to messages" |
+| Elchin        | Absent        | **Reason:** Not responding to messages  |
 
 ---
 

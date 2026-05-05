@@ -34,7 +34,7 @@
 **Design & Planning**
 
 - [Wireframes](Wireframes)
-- [Database Design & Implementation](Database-Diagrams)
+- [Database Design & Implementation](Database-Design-&-Implementation)
 - [Class Diagrams](Class-Diagrams)
 - [Website Prototypes](Website-Prototypes)
 

@@ -6,10 +6,10 @@ For an interactive, high-resolution view, please explore the **[live ERD on dbdi
 
 ## Visual Diagram
 
-_(Insert new v3 ERD image here)_
+<img src="https://github.com/user-attachments/assets/aa61ede5-273e-43ac-8db6-24c8408dd01e" alt="Current Entity-Relationship Diagram">
 
 <details>
-  <summary><b>Click to view legacy v1 ERD</b></summary>
+  <summary><b>Click to view legacy v2 ERD</b></summary>
   <img src="https://github.com/user-attachments/assets/5542a88b-5742-4ab4-8f34-1c8d56b3ddb4" alt="Legacy Entity-Relationship Diagram">
 </details>
 

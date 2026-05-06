@@ -40,4 +40,4 @@
 
 **UX**
 
-- [UX Test #1 - Warehosue Worker Test](UX-Test-1)
+- [UX Test #1 - Warehouse Worker Test](UX-Test-1)

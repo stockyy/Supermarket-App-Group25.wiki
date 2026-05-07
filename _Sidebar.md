@@ -1,7 +1,6 @@
 ### [Home](Home)
 
-**Meetings & Retrospectives**
-
+**Meetings & Retrospectives Notes**
 - [6th of March](6th-of-March)
 - [9th of March](9th-of-March)
 - [24th of March](24th-of-March)
@@ -15,30 +14,32 @@
 - [Sprint Retrospectives](Meetings-and-Retrospectives)
 
 **Personas**
-
 - [Warehouse Worker Persona](Warehouse-Worker-Persona)
 - [Warehouse Manager Persona](Warehouse-Manager-Persona)
 - [Customer Persona](Customer-Persona)
 - [Marketing Persona](Marketing-Persona)
 
-**Agile Requirements**
-
+**Job & User Stories**
 - [Job Stories](Job-Stories)
 - [User Stories](User-Stories)
 
-**Development & Technical**
+**Design & Planning**
+- [System Flow & Chain of Evidence](Design-and-Planning)
+- [Wireframes](Wireframes)
+- [Database & Class Diagrams](Database-Design-&-Implementation)
 
+**UX Testing**
+- [Usability Test #1 - Warehouse Worker Test](UX-Test-1)
+- [Accessibility Testing](Accessibility-Testing)
+- [Responsiveness Testing](Responsiveness-Testing)
+
+**Development & Technical**
 - [Tech Stack & General Project Structure](Tech-Stack-&-General-Project-Structure)
 - [Version Control Strategy](Version-Control-Strategy)
-- [Testing Strategy](Testing-Strategy)
+- [Testing Strategy (E2E & Security)](Testing-Strategy)
 
-**Design & Planning**
+**Deployment & Setup**
+- [Deployment & Setup Guide](README)
 
-- [Wireframes](Wireframes)
-- [Database Design & Implementation](Database-Design-&-Implementation)
-- [Class Diagrams](Class-Diagrams)
-- [Website Prototypes](Website-Prototypes)
+**Specialised Features**
 
-**UX**
-
-- [UX Test #1 - Warehouse Worker Test](UX-Test-1)

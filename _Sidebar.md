@@ -14,10 +14,10 @@
 - [Sprint Retrospectives](Meetings-and-Retrospectives)
 
 **Personas**
-- [Warehouse Worker Persona](Warehouse-Worker-Persona)
-- [Warehouse Manager Persona](Warehouse-Manager-Persona)
-- [Customer Persona](Customer-Persona)
-- [Marketing Persona](Marketing-Persona)
+- [Aiden Tandy - Warehouse Worker Persona](Warehouse-Worker-Persona)
+- [Roofus Patel - Warehouse Manager Persona](Warehouse-Manager-Persona)
+- [Sarah Jenkins - Customer Persona](Customer-Persona)
+- [Oliver Smith - Marketing Persona](Marketing-Persona)
 
 **Job & User Stories**
 - [Job Stories](Job-Stories)

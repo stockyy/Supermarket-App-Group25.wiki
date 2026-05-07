@@ -11,6 +11,7 @@
 - [28th of April](28th-April)
 - [3rd of May](3rd-of-May)
 - [5th of May](5th-of-May)
+- [7th of May](7th-of-May)
 - [Sprint Retrospectives](Meetings-and-Retrospectives)
 
 **Personas**

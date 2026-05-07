@@ -13,5 +13,33 @@
 - [7th of May](7th-of-May)
 - [Sprint Retrospectives](Meetings-and-Retrospectives)
 
+**Personas**
+- [Warehouse Worker Persona](Warehouse-Worker-Persona)
+- [Warehouse Manager Persona](Warehouse-Manager-Persona)
+- [Customer Persona](Customer-Persona)
+- [Marketing Persona](Marketing-Persona)
 
+**Job & User Stories**
+- [Job Stories](Job-Stories)
+- [User Stories](User-Stories)
+
+**Design & Planning**
+- [System Flow & Chain of Evidence](Design-and-Planning)
+- [Wireframes](Wireframes)
+- [Database & Class Diagrams](Database-Design-&-Implementation)
+
+**UX Testing**
+- [Usability Test #1 - Warehouse Worker Test](UX-Test-1)
+- [Accessibility Testing](Accessibility-Testing)
+- [Responsiveness Testing](Responsiveness-Testing)
+
+**Development & Technical**
+- [Tech Stack & General Project Structure](Tech-Stack-&-General-Project-Structure)
+- [Version Control Strategy](Version-Control-Strategy)
+- [Testing Strategy (E2E & Security)](Testing-Strategy)
+
+**Deployment & Setup**
+- [Deployment & Setup Guide](README)
+
+**Specialised Features**
 

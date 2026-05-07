@@ -29,7 +29,7 @@ To ensure all aspects of the application are robust, we divided our testing into
 
 ---
 
-## Security Testing (`Security Test`)
+## Security Testing (Automated)
 
 To ensure the integrity of our system and protect sensitive operational data, we implemented a rigorous automated security testing suite using Ktor's `testApplication` engine and JUnit. Our testing protocol validates the following core protections:
 

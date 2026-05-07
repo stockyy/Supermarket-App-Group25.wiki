@@ -41,5 +41,6 @@
 **Deployment & Setup**
 - [Deployment & Setup Guide](README)
 
-**Specialised Features**
+**Specialised/Extension Features**
+- [Our Specialised Features](Our-Specialised-Features)
 

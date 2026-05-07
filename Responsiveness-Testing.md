@@ -45,9 +45,9 @@ During our mobile emulation testing, we discovered several areas where the UI de
 
 ---
 
-## Actionable Takeaways & Triage Resolution
+## Actionable Takeaways & Resolutions
 
-Because these issues were discovered late in the development cycle, we prioritized system stability over sweeping UI redesigns. We adopted the following triage strategy:
+Because these issues were discovered late in the development cycle, we prioritized system stability over large UI redesigns. We adopted the following resolution strategy:
 
 1. **Critical Hotfixes:** We applied targeted CSS patches to unblock core workflows. For example, ensuring the header has a solid background for readability and adding `overflow-x: auto` to management tables so they can be swiped horizontally without breaking the page layout.
 2. **Agile Backlog:** Non-critical scaling issues (such as implementing a proper mobile hamburger menu for the header, fixing the basket layout spacing, and perfectly centering dynamic modals) have been logged in our backlog.

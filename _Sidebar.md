@@ -38,7 +38,7 @@
 - [Tech Stack & General Project Structure](Tech-Stack-&-General-Project-Structure)
 - [Version Control Strategy](Version-Control-Strategy)
 - [Testing Strategy (E2E & Security)](Testing-Strategy)
-- [Academic Integrity: Generative AI Usage](Gen-AI-Usage)
+- [Academic Integrity: Generative AI Usage](Gen‐AI-Usage)
 
 **Deployment & Setup**
 - [Deployment & Setup Guide](https://github.com/stockyy/Supermarket-App-Group25/blob/main/README.md)

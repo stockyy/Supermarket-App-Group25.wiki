@@ -17,11 +17,11 @@ In accordance with the permitted uses outlined in the module specification, Grou
 
 ### Documentation, README Support & Poster Content
 
-- **README and User Guidance:** Generative AI (OpenAI ChatGPT/Codex) was used in a supportive role to help proofread, translate, and structure English-language README guidance for the customer, management, and warehouse workflows. All generated text was reviewed and edited by the team to ensure that it accurately matched the implemented system.
+- **README and User Guidance:** Generative AI was used in a supportive role to help proofread, translate, and structure English-language README guidance for the customer, management, and warehouse workflows. All generated text was reviewed and edited by the team to ensure that it accurately matched the implemented system.
 
 - **Poster Pitch Support:** Generative AI was used to help summarise the Warehouse Manager persona, key system benefits, and poster wording. The final poster content was selected, adapted, and arranged by the team.
 
-- **Image Cropping and Presentation Assets:** Generative AI/Codex assistance was used to help prepare poster-friendly dashboard screenshots by advising on suitable crops and visual placement. The original screenshots came from our implemented application, and the team manually chose which versions to use.
+- **Image Cropping and Presentation Assets:** Generative AI assistance was used to help prepare poster-friendly dashboard screenshots by advising on suitable crops and visual placement. The original screenshots came from our implemented application, and the team manually chose which versions to use.
 
 ### Testing and Evaluation Support
 

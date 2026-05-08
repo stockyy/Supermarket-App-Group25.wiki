@@ -28,7 +28,7 @@ Our application goes beyond basic operations by implementing robust, real-world 
 | **CI/CD** | GitHub Actions · Gradle 9.3 |
 | **Utilities** | BCrypt (Security) · DataFaker (Seeding) |
 
-*(For full setup instructions, local deployment, and our database seeding strategy, please view the **[Deployment & Setup Guide (README)](README)**.)*
+*(For full setup instructions, local deployment, and our database seeding strategy, please view the **[Deployment & Setup Guide (ReadMe)](https://github.com/stockyy/Supermarket-App-Group25/blob/main/README.md)**.)*
 
 ---
 

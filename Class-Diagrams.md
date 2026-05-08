@@ -138,6 +138,6 @@ The class diagram above illustrates the core structural components of our Kotlin
 
 The architecture relies on two main types of classes:
 * **Controllers & Repositories (`<<Singleton>>`):** These act as the brains of our application. They house the business logic, process data, and execute secure database transactions (e.g., `CartRepository` handling shopping logic, `PicklistController` managing warehouse operations).
-* **Database Models:** These map directly to our SQLite database using the Exposed ORM framework. They define the schema and relationships (e.g., `1 to Many` relationships between an `Order` and its `PickItems`). 
+* **ORM Data Models:** While our separate Entity-Relationship Diagram (ERD) maps the actual SQLite database, these classes represent the Exposed ORM objects within our Kotlin code. They show how our backend repositories interact with database entities and enforce relationships (e.g., a `1 to Many` relationship between an `Order` and its `PickItems`).
 
 The directional arrows demonstrate how our singletons interact with and manage these underlying database models to serve the front end.

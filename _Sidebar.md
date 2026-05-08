@@ -39,7 +39,7 @@
 - [Testing Strategy (E2E & Security)](Testing-Strategy)
 
 **Deployment & Setup**
-- [Deployment & Setup Guide](README)
+- [Deployment & Setup Guide](https://github.com/stockyy/Supermarket-App-Group25/blob/main/README.md)
 
 **Specialised/Extension Features**
 - [Our Specialised Features](Our-Specialised-Features)

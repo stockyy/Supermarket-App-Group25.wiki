@@ -60,7 +60,7 @@ Guidelines and overviews of our engineering standards, infrastructure, and quali
 * [Tech Stack & General Project Structure](Tech-Stack-&-General-Project-Structure)
 * [Version Control Strategy](Version-Control-Strategy)
 * [Testing Strategy & Implementation (Automated, E2E & Security)](Testing-Strategy)
-* [Academic Integrity: Generative AI Usage](Gen-AI-Usage)
+* [Academic Integrity: Generative AI Usage](Gen‐AI-Usage)
 
 ### UX & Usability Testing
 Evidence of our continuous design improvement based on real user feedback and system audits.

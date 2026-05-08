@@ -26,8 +26,8 @@
 **Design & Planning**
 - [System Flow & Chain of Evidence](Design-and-Planning)
 - [Wireframes](Wireframes)
-* [Database Design & Implementation (ERD)](Database-Design-&-Implementation)
-* [Class Diagrams](Class-Diagrams)
+- [Database Design & Implementation (ERD)](Database-Design-&-Implementation)
+- [Class Diagrams](Class-Diagrams)
 
 **UX Testing**
 - [Usability Test #1 - Warehouse Worker Test](UX-Test-1)

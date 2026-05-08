@@ -7,6 +7,7 @@
 - **JB-W-05:** **When** I finish a picklist, **I want to** check my "Settings" profile to see my average pick rate (items per hour) and total completed lists, **so I can** track my performance and try to beat my previous targets.
 - **JB-W-06:** **When** I am picking an order and confirm an item is completely missing from both the shelf and backstock, **I want to** log it as an "offsale" directly from my picking screen, **so I can** record the missing product on the system & immediately move on to my next item without halting my pick rate.
 - **JB-W-07:** **When** I am actively picking items on my route, **I want to** be able to click a button to view the entire list of remaining products, **so I can** look ahead, anticipate my upcoming picks, and mentally group picks that are located close together.
+- **JB-W-08:** **When** I am in the middle of an active picking route, **I want to** have a distraction-free interface with unnecessary navigation (like the main header) removed, **so I can** maintain complete focus on my current items and prevent concentration lapses that lead to mispicks.
 
 ## Sarah Jenkins (Customer)
 

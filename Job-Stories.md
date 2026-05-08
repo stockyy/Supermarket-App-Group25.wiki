@@ -21,6 +21,8 @@
 
 ## Sarah Jenkins (Customer)
 
+### Note: More job stories were written and linked to github issues but due to timing constraints I wasn't able to include them here. 
+
 - **JB-C-01:** **When** I am building my weekly shopping basket on the web app, **I want to** see stock levels that are updated in real-time, **so that** I don't have to deal with unexpected substitutions or missing ingredients for my family's meals.
 - **JB-C-02:** **When** my order has been picked by the warehouse team, **I want to** review any price changes and substitution details through the app, **so that** I can maintain control over my household budget.
 - **JB-C-03:** When I have finished my previous weekly shop, I want to quickly re-add my regular items to a new basket from my order history, so that I can complete my weekly shop in minutes without searching for the same products from scratch.

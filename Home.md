@@ -1,42 +1,68 @@
 # Welcome to the Supermarket App (Group 25) Wiki
 
-Welcome to the official documentation hub for Group 25's Supermarket Management and E-Commerce System. 
+Welcome to the documentation hub for Group 25's Supermarket Application. This platform is designed to support the entire lifecycle of a modern online supermarket. It integrates customer-facing shopping, warehouse logistics, and management analytics into a single cohesive system, allowing for highly efficient inventory management and order fulfillment.
 
-This wiki serves as the central repository for our team's project management, system architecture, user research, and technical documentation. Use the links below or the sidebar navigation to explore the different phases of our development lifecycle.
+Use the links below to explore the different phases of our development lifecycle.
 
 ---
+
+## Core System Features
+
+Our application goes beyond basic operations by implementing robust, real-world logistics:
+
+* **Customers**: Browse products, manage baskets, place orders, and handle substitutions for out-of-stock items.
+* **Warehouse Staff**: Pick orders into physical crates using a strict "Scan Item -> Scan Crate" workflow, maintain cold-chain compliance, and record live wastage/offsales.
+* **Managers & Analysts**: View real-time sales dashboards, track worker performance metrics, manage staff accounts, and access system audit logs.
+
+*(Read more about our advanced logic on the **[Our Specialised Features](Our-Specialised-Features)** page).*
+
+---
+
+## Tech Stack Overview
+
+| Layer | Technology |
+| :--- | :--- |
+| **Server** | Kotlin 2.3 · Ktor 3.4 · JDK 21 |
+| **Database** | SQLite · Exposed ORM |
+| **Frontend** | Vanilla JS / HTML / CSS (Served via Ktor) |
+| **CI/CD** | GitHub Actions · Gradle 9.3 |
+| **Utilities** | BCrypt (Security) · DataFaker (Seeding) |
+
+*(For full setup instructions, local deployment, and our database seeding strategy, please view the **[Deployment & Setup Guide (README)](README)**.)*
+
+---
+
+## Wiki Directory 
 
 ## Project Management & Agile Tracking
 We operate using an Agile methodology, ensuring continuous iteration, regular team synchronization, and reflection.
 * **Meetings & Retrospectives:** [View all Meeting Notes and Sprint Retrospectives](https://github.com/stockyy/Supermarket-App-Group25/wiki/Meetings-and-Retrospectives)
 * **Task Tracking:** View our live [GitHub Project Board](https://github.com/users/stockyy/projects/3/views/1) for current issues and milestones.
 
-## User Research & Requirements
-Our system is fundamentally driven by user needs. Every feature we develop is grounded in real-world observations and mapped directly to these profiles.
-* **Personas:** 
-  * [Warehouse Worker Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Worker-Persona)
-  * [Warehouse Manager Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Warehouse-Manager-Persona)
-  * [Customer Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Customer-Persona)
-  * [Marketing Persona](https://github.com/stockyy/Supermarket-App-Group25/wiki/Marketing-Persona)
-* **Agile Requirements:** [Job Stories](https://github.com/stockyy/Supermarket-App-Group25/wiki/Job-Stories)
+### User Research & Requirements
+Our system is fundamentally driven by user needs. Features we develop are grounded in real-world observations and mapped to these profiles.
+* **Personas:**
+    * [Aiden Tandy (Warehouse Worker)](Warehouse-Worker-Persona)
+    * [Roofus Patel (Warehouse Manager)](Warehouse-Manager-Persona)
+    * [Sarah Jenkins (Customer)](Customer-Persona)
+    * [Oliver Smith (Marketing Analyst)](Marketing-Persona)
+* **Requirements:** [Job Stories](Job-Stories) & [User Stories](User-Stories)
 
-## Technical Documentation
+### System Design & Architecture
+Visual breakdowns of our backend architecture, frontend flow, and "Chain of Evidence."
+* [System Flow & Chain of Evidence](Design-and-Planning)
+* [Database Design & Implementation (ERD)](Database-Design-&-Implementation)
+* [Class Diagrams](Class-Diagrams)
+* [Wireframes](Wireframes)
+
+### Engineering & Technical Documentation
 Guidelines and overviews of our engineering standards, infrastructure, and quality assurance pipelines.
-* [Tech Stack & General Project Structure](https://github.com/stockyy/Supermarket-App-Group25/wiki/Tech-Stack-&-General-Project-Structure)
-* [Version Control Strategy](https://github.com/stockyy/Supermarket-App-Group25/wiki/Version-Control-Strategy)
-* [Testing Strategy](https://github.com/stockyy/Supermarket-App-Group25/wiki/Testing-Strategy)
+* [Tech Stack & General Project Structure](Tech-Stack-&-General-Project-Structure)
+* [Version Control Strategy](Version-Control-Strategy)
+* [Testing Strategy & Implementation (Automated, E2E & Security)](Testing-Strategy)
 
-## System Design & Architecture
-Visual breakdowns of our database, class structures, and user interfaces.
-* [Database Diagrams](https://github.com/stockyy/Supermarket-App-Group25/wiki/Database-Diagrams)
-* [Class Diagrams](https://github.com/stockyy/Supermarket-App-Group25/wiki/Class-Diagrams)
-* [Wireframes](https://github.com/stockyy/Supermarket-App-Group25/wiki/Wireframes)
-* [Website Prototypes](https://github.com/stockyy/Supermarket-App-Group25/wiki/Website-Prototypes)
-
-## UX & Usability Testing
-Evidence of our continuous design improvement based on real user feedback.
-* [User Stories](User-Stories)
-* [UX Test #1](UX-Test-1) *(Placeholder for upcoming testing evidence)*
-
----
-*Built with Kotlin (Ktor), Vanilla JavaScript, Python, and SQLite.*
+### UX & Usability Testing
+Evidence of our continuous design improvement based on real user feedback and system audits.
+* [Accessibility Testing (WCAG & Wave)](Accessibility-Testing)
+* [Responsiveness Testing](Responsiveness-Testing)
+* [Usability Test #1 (Warehouse Worker Flow)](UX-Test-1)

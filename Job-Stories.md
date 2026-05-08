@@ -23,6 +23,12 @@
 
 - **JB-C-01:** **When** I am building my weekly shopping basket on the web app, **I want to** see stock levels that are updated in real-time, **so that** I don't have to deal with unexpected substitutions or missing ingredients for my family's meals.
 - **JB-C-02:** **When** my order has been picked by the warehouse team, **I want to** review any price changes and substitution details through the app, **so that** I can maintain control over my household budget.
+- **JB-C-03:** When I have finished my previous weekly shop, I want to quickly re-add my regular items to a new basket from my order history, so that I can complete my weekly shop in minutes without searching for the same products from scratch.
+- **JB-C-04:** When I reach checkout, I want to choose a delivery slot from a list that reflects real warehouse capacity and availability, so that I can plan my week knowing the delivery will actually arrive at the time I selected.
+- **JB-C-05:** When an item in my basket becomes unavailable during picking, I want to have pre-set my substitution preferences per item, so that I never receive a replacement that doesn't meet my family's dietary requirements.
+- **JB-C-06:** When my order has left the warehouse, I want to receive live delivery status updates through the app, so that I can make sure someone is home to receive it without having to guess or repeatedly check.
+- **JB-C-07:** When I am browsing products, I want to filter the catalogue by dietary and allergen requirements, so that I can find safe and suitable items for my family quickly without reading every product label individually.
+
 
 ## Oliver Smith (Marketing Analyst)
 

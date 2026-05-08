@@ -95,6 +95,15 @@ As a Warehouse Picker, I want the ability to view all remaining unpicked items o
   - The UI displays a modal or secondary screen listing the remaining products, their required quantities, and their `location` codes.
   - The worker can easily return to the active picking screen without losing their current place.
 
+**US-W-08: Distraction-Free Active Picking Interface**
+As a Warehouse Picker, I want the active picking screen to hide the global navigation header and non-essential buttons, so that I am not distracted and can focus solely on picking efficiency.
+- **Traceability:** Maps to Aiden's "Vulnerability to User Error" pain point (specifically his note that a minor lapse in concentration leads to mispicks) and Job Story **JB-W-08**.
+- **Priority:** Should Have
+- **Estimation:** Small
+- **Acceptance Criteria:**
+  - When a picker begins an active picklist, the global site header is hidden.
+  - The screen only displays the current item, quantity, crate destination, and related picking controls.
+
 ## Marketing Analyst
 
 **User Story:**

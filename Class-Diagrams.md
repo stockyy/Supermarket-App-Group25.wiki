@@ -1,3 +1,4 @@
+### Class Diagram
 ```mermaid
 classDiagram
     %% CORE DATABASE MODELS (Exposed Tables)
@@ -131,3 +132,12 @@ classDiagram
     PickItem "0..*" --> "1" Crate : placed in
     Order "1" --> "1..*" PickItem : fulfilled by
 ```
+
+### Backend Architecture Overview
+The class diagram above illustrates the core structural components of our Kotlin/Ktor backend. To ensure a clean separation of concerns and maintainable code, our system is divided into functional subsystems (E-Commerce, Warehousing, and Management). 
+
+The architecture relies on two main types of classes:
+* **Controllers & Repositories (`<<Singleton>>`):** These act as the brains of our application. They house the business logic, process data, and execute secure database transactions (e.g., `CartRepository` handling shopping logic, `PicklistController` managing warehouse operations).
+* **Database Models:** These map directly to our SQLite database using the Exposed ORM framework. They define the schema and relationships (e.g., `1 to Many` relationships between an `Order` and its `PickItems`). 
+
+The directional arrows demonstrate how our singletons interact with and manage these underlying database models to serve the front end.

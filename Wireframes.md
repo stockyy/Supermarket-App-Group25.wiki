@@ -123,23 +123,13 @@ Each wireframe serves the following purpose: 
 
 ---
 
-## Warehouse Manager Wireframe
+## Wareouse Manager & Marketing Analyst Wireframe
 
-### Latest Version
-> *No wireframe uploaded yet*
+### Latest Version (v2)
+<img width="4364" height="3086" alt="Wireframes manager-1" src="https://github.com/user-attachments/assets/abe6fc56-d947-4311-bb18-ea4ca6c94498" />
+<img width="4364" height="3086" alt="Wireframes manager-2" src="https://github.com/user-attachments/assets/02db50d7-acf9-4198-9e57-130c625a9aef" />
 
-### Changes / Justification
-> *No changes documented yet*
 
-### Version History
-> *No versions yet*
-
----
-
-## Marketing Analyst Wireframe
-
-### Latest Version (v1)
-![marketing wireframe v1](https://github.com/user-attachments/assets/707f1657-2ae8-4f03-afe3-638dbd9a3b23)
 
 ### Changes / Justification
 
@@ -149,4 +139,7 @@ Each wireframe serves the following purpose: 
 * Highlights key metrics like total sales and orders per category
 
 ### Version History
-> *No previous versions yet*
+<details>
+<summary>Click to see v1</summary>
+
+![marketing wireframe v1](https://github.com/user-attachments/assets/707f1657-2ae8-4f03-afe3-638dbd9a3b23)

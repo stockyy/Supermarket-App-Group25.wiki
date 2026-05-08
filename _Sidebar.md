@@ -31,6 +31,7 @@
 
 **UX Testing**
 - [Usability Test #1 - Warehouse Worker Test](UX-Test-1)
+- [Usability Test #2 - Customer Test](UX-Test-2)
 - [Accessibility Testing](Accessibility-Testing)
 - [Responsiveness Testing](Responsiveness-Testing)
 

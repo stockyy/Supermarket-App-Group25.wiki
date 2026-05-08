@@ -104,6 +104,83 @@ As a Warehouse Picker, I want the active picking screen to hide the global navig
   - When a picker begins an active picklist, the global site header is hidden.
   - The screen only displays the current item, quantity, crate destination, and related picking controls.
 
+# Customer 
+
+### US-C-01: Re-order from Order History
+
+> As a Customer, I want to view my previous orders and add individual items or a full previous order to my current basket, so that I can quickly rebuild my regular weekly shop without manually searching for each product.
+
+- **Traceability:** Maps to Sarah's "Streamlined Re-ordering" goal and JB-C-03.
+- **Priority:** Must Have
+- **Estimation:** Medium
+- **Acceptance Criteria:**
+  - The customer dashboard displays a chronological list of the user's previous orders.
+  - Each past order shows item names, quantities, and the order date.
+  - The user can add a single item from a previous order to the current basket in one click.
+  - The user can add all items from a previous order to the current basket in one action.
+  - Items that are no longer stocked are clearly flagged and excluded from bulk re-add.
+
+---
+
+### US-C-02: Delivery Slot Selection at Checkout
+
+> As a Customer, I want to view and select an available delivery slot during checkout, so that I can schedule my delivery at a time that suits me with confidence the slot is genuine and will be honoured.
+
+- **Traceability:** Maps to Sarah's "Inventory Reliability" goal and JB-C-04.
+- **Priority:** Must Have
+- **Estimation:** Large
+- **Acceptance Criteria:**
+  - Available delivery slots are displayed during the checkout process, organised by date and time window.
+  - Slots that are fully booked are displayed as unavailable and cannot be selected.
+  - The selected slot is confirmed and displayed on the order confirmation screen.
+  - If a slot becomes unavailable between selection and payment, the user is prompted to choose an alternative before completing the order.
+
+---
+
+### US-C-03: Per-Item Substitution Preferences
+
+> As a Customer, I want to set substitution preferences for each item in my basket (accept any substitution, accept a specific alternative, or decline substitutions), so that I maintain control over my order and never receive a replacement that doesn't suit my family's needs.
+
+- **Traceability:** Maps to Sarah's "Inaccurate Substitutions" pain point and JB-C-05.
+- **Priority:** Should Have
+- **Estimation:** Medium
+- **Acceptance Criteria:**
+  - Each item in the basket has a substitution preference selector with at least three options: Accept Any, Decline, or Specify Alternative.
+  - Substitution preferences are saved and persist if the customer edits the basket before checkout.
+  - The warehouse picker's interface displays the customer's substitution preference alongside each item on the picklist.
+  - If a substitution is made, the preference selected by the customer is respected, and the post-order summary reflects what was substituted and why.
+
+---
+
+### US-C-04: Live Order Status Tracking
+
+> As a Customer, I want to view the real-time status of my current order (e.g. Order Confirmed, Being Picked, Out for Delivery, Delivered), so that I can plan when to be home without needing to contact customer support.
+
+- **Traceability:** Maps to Sarah's "Post-Purchase Transparency" goal and JB-C-06.
+- **Priority:** Must Have
+- **Estimation:** Medium
+- **Acceptance Criteria:**
+  - The order tracking page displays the current status of the order, updated in real time as the warehouse updates it.
+  - Status transitions (e.g. Confirmed → Being Picked → Dispatched → Delivered) are displayed in a clear sequential progress indicator.
+  - The timestamp of each status change is recorded and visible to the customer.
+  - The page is accessible without navigating away from the main app and does not require a page refresh to update.
+
+---
+
+### US-C-05: Dietary and Allergen Product Filtering
+
+> As a Customer, I want to filter the product catalogue by dietary requirements and allergens (e.g. gluten-free, dairy-free, vegetarian, nut-free), so that I can quickly find products that are safe for my family without manually checking every item.
+
+- **Traceability:** Maps to Sarah's "Inventory Reliability" and "Streamlined Re-ordering" goals and JB-C-07.
+- **Priority:** Should Have
+- **Estimation:** Small
+- **Acceptance Criteria:**
+  - The product browsing page includes a filter panel with clearly labelled dietary and allergen options.
+  - Multiple filters can be applied simultaneously, and results update dynamically without a full page reload.
+  - Products that do not match the active filters are hidden from the results list.
+  - Filter selections persist if the customer navigates between product categories during the same session.
+  - Each product's allergen and dietary information is sourced from the product data and is accurate.
+
 ## Marketing Analyst
 
 **User Story:**

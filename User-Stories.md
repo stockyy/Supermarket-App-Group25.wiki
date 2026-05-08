@@ -106,6 +106,8 @@ As a Warehouse Picker, I want the active picking screen to hide the global navig
 
 # Customer 
 
+### Note: More user stories were written and linked to github issues but due to timing constraints I wasn't able to include them here. 
+
 ### US-C-01: Re-order from Order History
 
 > As a Customer, I want to view my previous orders and add individual items or a full previous order to my current basket, so that I can quickly rebuild my regular weekly shop without manually searching for each product.
